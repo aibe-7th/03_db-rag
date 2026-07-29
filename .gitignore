@@ -1,0 +1,41 @@
+HELP.md
+target/
+
+### 비밀정보 — API 키와 DB 비밀번호가 들어간다. 절대 커밋하지 않는다 ###
+.env
+.env.local
+!.env.example
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Claude Code — 개인 로컬 설정만 제외 (settings.json 은 공유한다) ###
+.claude/settings.local.json

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw -q compile)",
+      "Bash(./mvnw -q compile *)",
+      "Bash(./mvnw -q -o compile *)",
+      "Bash(./mvnw -q -DskipTests compile *)",
+      "Bash(./mvnw -o compile *)",
+      "Bash(curl -s localhost:*)",
+      "Bash(curl -s http://localhost:*)",
+      "Bash(curl -sS http://localhost:*)",
+      "Bash(curl -s https://raw.githubusercontent.com/*)"
+    ]
+  }
+}
